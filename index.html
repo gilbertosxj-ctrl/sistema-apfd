@@ -1,0 +1,527 @@
+<!--
+  Sistema APFD 2.0 - Auto de Prisão em Flagrante Delito
+  Autor: Gilberto Silva Xavier Júnior
+  Licença: Creative Commons Atribuição-NãoComercial 4.0 Internacional (CC BY-NC 4.0)
+  URL da Licença: https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br
+-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Gilberto Silva Xavier Júnior">
+    <meta name="copyright" content="© 2026 Gilberto Silva Xavier Júnior - CC BY-NC 4.0">
+    <link rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br">
+    <title>Sistema APFD 2.0 - Versão Portátil Offline</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- BARRA DE NAVEGAÇÃO SUPERIOR -->
+    <header class="top-navbar">
+        <a class="brand" href="#home" onclick="navigateTo('home'); return false;">
+            <span>⚖️ Sistema APFD 2.0</span>
+        </a>
+        <nav>
+            <a href="#home" data-nav="home" class="active-nav" onclick="navigateTo('home'); return false;">Início</a>
+            <a href="#nocoes-gerais" data-nav="nocoes-gerais" onclick="navigateTo('nocoes-gerais'); return false;">Noções Gerais</a>
+            <a href="#procedimento-padrao" data-nav="procedimento-padrao" onclick="navigateTo('procedimento-padrao'); return false;">Procedimento</a>
+            <a href="#fluxograma" data-nav="fluxograma" onclick="navigateTo('fluxograma'); return false;">Fluxograma</a>
+            <a href="#prazos" data-nav="prazos" onclick="navigateTo('prazos'); return false;">Prazos</a>
+            <a href="#sistema-apfd" data-nav="sistema-apfd" onclick="navigateTo('sistema-apfd'); return false;">Formulário APFD</a>
+            <a href="#advogado" data-nav="advogado" onclick="navigateTo('advogado'); return false;">Advogado</a>
+        </nav>
+    </header>
+
+    <main class="main-wrapper">
+
+        <!-- SEÇÃO 0: HOME -->
+        <section id="sec-home" class="app-section active-section">
+            <div class="home-header">
+                <h2>Sistema de Auto de Prisão em Flagrante Delito</h2>
+                <p>Selecione uma carta para acessar o módulo desejado</p>
+            </div>
+
+            <div class="hand-of-cards">
+                <a href="#nocoes-gerais" class="card-item c-blue" onclick="navigateTo('nocoes-gerais'); return false;">
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    <h3>Noções Gerais</h3>
+                    <div class="card-content">Conceitos básicos, fundamentação legal e definições essenciais para o processo.</div>
+                </a>
+
+                <a href="#procedimento-padrao" class="card-item c-green" onclick="navigateTo('procedimento-padrao'); return false;">
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
+                    <h3>Procedimento Padrão</h3>
+                    <div class="card-content">Passo a passo detalhado para a lavratura correta do auto de prisão.</div>
+                </a>
+
+                <a href="#fluxograma" class="card-item c-purple" onclick="navigateTo('fluxograma'); return false;">
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M14 4h-4v4h4V4zm-6 8H4v4h4v-4zm12 0h-4v4h4v-4zm-6 0h-4v4h4v-4zM11 8v4h2V8h-2zm-5 2v2h2v-2H6zm10 0v2h2v-2h-2z"/></svg>
+                    <h3>Fluxograma</h3>
+                    <div class="card-content">Visualização gráfica e esquemática de todo o fluxo do processo.</div>
+                </a>
+
+                <a href="#prazos" class="card-item c-orange" onclick="navigateTo('prazos'); return false;">
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>
+                    <h3>Prazos</h3>
+                    <div class="card-content">Tabela completa e rigorosa de todos os prazos legais e administrativos.</div>
+                </a>
+
+                <a href="#sistema-apfd" class="card-item c-teal" onclick="navigateTo('sistema-apfd'); return false;">
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M21 2H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h7v2H8v2h8v-2h-2v-2h7c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H3V4h18v12z"/></svg>
+                    <h3>Sistema APFD</h3>
+                    <div class="card-content">Acesso ao formulário automatizado para geração e preenchimento do Auto.</div>
+                </a>
+
+                <a href="#advogado" class="card-item c-red" onclick="navigateTo('advogado'); return false;">
+                    <svg class="card-icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                    <h3>Advogado</h3>
+                    <div class="card-content">Prerrogativas, tratamento adequado e procedimentos ao lidar com advogados.</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 1: NOÇÕES GERAIS -->
+        <section id="sec-nocoes-gerais" class="app-section">
+            <div class="page-wrapper-inner">
+                <a href="#home" class="btn-voltar" onclick="navigateTo('home'); return false;">← Voltar ao Menu APFD</a>
+                <div class="apfd-page-container">
+                    <div class="apfd-header"><h1>Noções Gerais</h1></div>
+                    <div class="apfd-content">
+                        <p>A título de noções gerais, transcrevemos a seguir as lições dos professores Cláudio Amin Miguel e Nelson Coldibelli (<em>in</em> Elementos de Direito Processual Penal Militar. Rio de Janeiro: Lumen Juris, 2004), com cujo teor é de se concordar:</p>
+                        <p>Cuida-se (a Prisão em Flagrante) de uma exceção ao princípio de que ninguém pode ser preso sem ordem escrita de autoridade competente, prevista no inciso LXI do art. 5º da Constituição da República.</p>
+                        <p>Júlio Fabrini Mirabete (1997) explica-nos a origem da palavra "flagrante" (<em>in</em> Código de Processo Penal Interpretado. São Paulo: Atlas, 1997, p. 383):</p>
+                        <blockquote>"A palavra 'flagrante' é derivada do latim, flagrare (queimar) e flagrans, flagrantis (ardente, brilhante, resplandecente), que, no léxico é acalorado, evidente, notório, visível, manifesto. Em sentido jurídico, flagrante é uma qualidade do delito, é o delito que está sendo cometido, praticado, é o ilícito patente, irrecusável, insofismável, que permite a prisão de seu autor, sem mandado, por ser considerado a certeza visual do crime. Assim, a possibilidade de se prender alguém em flagrante delito é um sistema de autodefesa da sociedade, derivada da necessidade social de se fazer cessar a prática criminosa e a perturbação da ordem, tendo também o sentido salutar providência acautelatória da prova de materialidade do fato e da respectiva autoria".</blockquote>
+                        <p>Enquanto para os militares se trata de um dever efetuar a prisão em flagrante, para os civis é mera faculdade. No primeiro caso, a doutrina denomina de <strong>flagrante compulsório ou coercitivo</strong>, sendo o segundo o chamado <strong>flagrante facultativo</strong>.</p>
+                        <h3>Definição Legal (Art. 244 do CPPM)</h3>
+                        <blockquote>
+                            <strong>Art. 244. Considera-se em flagrante delito aquele que:</strong>
+                            <ul>
+                                <li>a) está cometendo o crime;</li>
+                                <li>b) acaba de cometê-lo;</li>
+                                <li>c) é perseguido logo após o fato delituoso em situação que faça acreditar ser ele o seu autor;</li>
+                                <li>d) é encontrado, logo depois, com instrumentos, objetos, material ou papéis que façam presumir a sua participação no fato delituoso.</li>
+                            </ul>
+                            <strong>Parágrafo único.</strong> Nas infrações permanentes, considera-se o agente em flagrante delito enquanto não cessar a permanência.
+                        </blockquote>
+                        <h3>Formalidades Constitucionais</h3>
+                        <ul>
+                            <li><strong>LXII</strong> - A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;</li>
+                            <li><strong>LXIII</strong> - O preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;</li>
+                            <li><strong>LXIV</strong> - O preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;</li>
+                        </ul>
+                        <p style="color: #d9534f; font-weight: bold;">A inobservância de qualquer das formalidades acima levará ao relaxamento da custódia por ilegalidade, tornando o auto de prisão em flagrante imprestável como peça coercitiva.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 2: PROCEDIMENTO PADRÃO -->
+        <section id="sec-procedimento-padrao" class="app-section">
+            <div class="page-wrapper-inner">
+                <a href="#home" class="btn-voltar" onclick="navigateTo('home'); return false;">← Voltar ao Menu APFD</a>
+                <div class="apfd-page-container">
+                    <div class="apfd-header"><h1>Procedimento Padrão</h1></div>
+                    <div class="apfd-content">
+                        <h3>1º Passo - Apresentação do Preso</h3>
+                        <p>É necessário imaginar a hipótese em que determinada pessoa cometa certo ato ilícito, por exemplo, em lugar sujeito à Administração Militar. Essa pessoa deverá ser presa em flagrante delito por qualquer militar que, assim, deverá apresentá-la ao comandante da unidade ou, na ausência deste (p. ex, dias sem expediente), ao oficial-de-dia. A pessoa que trouxer o preso será qualificada como o "<strong>condutor</strong>" e deverá se valer da presença de testemunhas que o acompanhem.</p>
+                        <p>Contudo, a figura do "condutor" poderá não existir se o cometimento do ato ilícito se der na presença do próprio comandante da unidade ou, na ausência deste, na do oficial-de-dia. Em qualquer caso, o comandante, o oficial-de-dia ou a autoridade designada será considerado o "<strong>Presidente do Flagrante</strong>".</p>
+                        <h3>2º Passo - Autuação e designação do escrivão</h3>
+                        <p>Na presença do preso, o Presidente do Flagrante realizará a autuação do APF e designará o escrivão mediante Portaria, o qual firmará o Termo de Compromisso.</p>
+                        <h3>3º Passo - Lavratura do Auto</h3>
+                        <p>Autuado e designado o escrivão, o Presidente do Flagrante verificará a idade do preso e procederá à qualificação completa de todos os envolvidos, seguida das oitivas na ordem legal: condutor, testemunhas, vítima (se houver) e interrogatório do indiciado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 3: FLUXOGRAMA -->
+        <section id="sec-fluxograma" class="app-section">
+            <div class="page-wrapper-inner wide">
+                <a href="#home" class="btn-voltar" onclick="navigateTo('home'); return false;">← Voltar ao Menu APFD</a>
+                <div class="apfd-page-container">
+                    <div class="apfd-header"><h1>Fluxograma do APFD</h1></div>
+                    <div class="apfd-content"><p>Acompanhe as etapas desde a captura até a remessa à Justiça Militar.</p></div>
+                    <div class="fluxo-container">
+                        <div class="fluxo-box"><strong>Cometimento do Crime</strong><span>e Prisão do Autor</span></div>
+                        <div class="line-vertical"></div>
+                        <div class="fluxo-box"><strong>Apresentação do Preso</strong><span>à Autoridade (Presidente do Flagrante)</span></div>
+                        <div class="line-vertical"></div>
+                        <div class="fluxo-box"><strong>Autuação e Portaria</strong><span>Designação e Compromisso do Escrivão</span></div>
+                        <div class="line-vertical"></div>
+                        <div class="fluxo-box"><strong>Lavratura do Auto</strong><span>Condutor → Testemunhas → Vítima → Indiciado</span></div>
+                        <div class="line-vertical"></div>
+                        <div class="fluxo-box dark"><strong>Recolhimento</strong><span>do Indiciado à Prisão</span></div>
+                        <div class="branch-wrapper">
+                            <div class="branch-connector"></div>
+                            <div class="branch-col">
+                                <div class="fluxo-box alert"><strong>Relaxamento da Prisão</strong></div>
+                                <div class="line-vertical"></div>
+                                <div class="fluxo-box dark"><strong>Comunicação</strong><span>à Autoridade Judiciária</span></div>
+                            </div>
+                            <div class="branch-col">
+                                <div class="fluxo-box"><strong>Expedição de Ofícios</strong><span>Exame de Corpo de Delito e Perícias</span></div>
+                                <div class="line-vertical"></div>
+                                <div class="fluxo-box"><strong>Nota de Culpa e Certidão</strong><span>Prazo máximo: 24 horas</span></div>
+                                <div class="line-vertical"></div>
+                                <div class="fluxo-box"><strong>Relatório</strong></div>
+                                <div class="line-vertical"></div>
+                                <div class="fluxo-box dark"><strong>Remessa</strong><span>à Autoridade Judiciária</span></div>
+                            </div>
+                            <div class="branch-col">
+                                <div class="fluxo-box alert"><strong>Encaminhamento</strong><span>Preso à Autoridade Civil</span></div>
+                                <div class="line-vertical"></div>
+                                <div class="fluxo-box dark"><strong>Comunicação</strong><span>à Autoridade Judiciária</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 4: PRAZOS -->
+        <section id="sec-prazos" class="app-section">
+            <div class="page-wrapper-inner">
+                <a href="#home" class="btn-voltar" onclick="navigateTo('home'); return false;">← Voltar ao Menu APFD</a>
+                <div class="apfd-page-container">
+                    <div class="apfd-header"><h1>Prazos</h1></div>
+                    <div class="apfd-content">
+                        <p>Apresentado o preso ao Presidente do Flagrante, deve-se ouvi-lo de <strong>imediato</strong>, além do condutor e testemunhas (<strong>art. 245 CPPM</strong>).</p>
+                        <p>Recolhido o acusado à prisão, procede-se de <strong>imediato</strong> ao exame de corpo de delito e demais diligências (<strong>art. 246 CPPM</strong>). O prazo para fornecer a Nota de Culpa é de <span class="highlight-prazo">vinte e quatro horas</span>, mediante recibo (<strong>art. 247 CPPM</strong>).</p>
+                        <p>O Auto de Prisão em Flagrante deve ser remetido à autoridade judiciária de modo <span class="highlight-prazo">imediato</span>, ou em <span class="highlight-prazo">até cinco dias</span> se depender de diligências complementares (<strong>art. 251 CPPM</strong>), comunicando-se de imediato a prisão ao Juízo (<strong>art. 248 CPPM</strong>).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 5: SISTEMA APFD (FORMULÁRIO + PREVIEW/EXPORTAÇÃO) -->
+        <section id="sec-sistema-apfd" class="app-section">
+            <div class="page-wrapper-inner wizard-wrap">
+                <a href="#home" class="btn-voltar" onclick="navigateTo('home'); return false;">← Voltar ao Menu APFD</a>
+
+                <!-- FORMULÁRIO WIZARD -->
+                <div id="wizard-form-wrapper" class="wizard-container">
+                    <div class="wizard-top-bar">
+                        <h1>Sistema APFD 2.0</h1>
+                        <div class="autosave-bar">
+                            <span id="autosave-status">✓ Salvamento automático ativo</span>
+                            <button type="button" class="btn-limpar" onclick="limparFormulario()">Limpar Formulário</button>
+                        </div>
+                    </div>
+
+                    <div class="step-indicator-container">
+                        <div class="step-indicator active" onclick="jumpToTab(0)"><span class="step-label">Dados/Auth</span>1</div>
+                        <div class="step-indicator" onclick="jumpToTab(1)"><span class="step-label">Indiciados</span>2</div>
+                        <div class="step-indicator" onclick="jumpToTab(2)"><span class="step-label">Condutor</span>3</div>
+                        <div class="step-indicator" onclick="jumpToTab(3)"><span class="step-label">Testemunhas</span>4</div>
+                        <div class="step-indicator" onclick="jumpToTab(4)"><span class="step-label">Vítimas</span>5</div>
+                        <div class="step-indicator" onclick="jumpToTab(5)"><span class="step-label">Finalização</span>6</div>
+                    </div>
+
+                    <form id="regForm" onsubmit="event.preventDefault(); gerarDocumentosAPFD();">
+
+                        <!-- ABA 1 -->
+                        <div class="tab" style="display:block;">
+                            <h2 class="section-header">1. Dados da Organização</h2>
+                            <div class="form-grid">
+                                <div class="form-group span-2">
+                                    <label>Força Singular:</label>
+                                    <select name="forca_singular">
+                                        <option value="Exército Brasileiro">Exército Brasileiro</option>
+                                        <option value="Marinha do Brasil">Marinha do Brasil</option>
+                                        <option value="Força Aérea Brasileira">Força Aérea Brasileira</option>
+                                    </select>
+                                </div>
+                                <div class="form-group span-2">
+                                    <label>Escalão Superior:</label>
+                                    <input type="text" name="escalao_superior" placeholder="Ex: Comando Militar do Nordeste" />
+                                </div>
+                                <div class="form-group span-2">
+                                    <label>Escalão Considerado:</label>
+                                    <input type="text" name="escalao_considerado" placeholder="Ex: 7ª Região Militar" />
+                                </div>
+                                <div class="form-group span-2">
+                                    <label>Denominação Histórica:</label>
+                                    <input type="text" name="denominacao_historica" placeholder="Ex: Região Matias de Albuquerque" />
+                                </div>
+                                <div class="form-group full-width">
+                                    <label>Endereço e Fone da OM (Cabeçalho):</label>
+                                    <input type="text" name="endereco_om" placeholder="Ex: Av. Visconde de São Leopoldo, 198 - Engenho do Meio, Recife-PE - Fone: (81) 2129-XXXX" />
+                                </div>
+
+                                <h2 class="section-header">Dados do Fato</h2>
+                                <div class="form-group span-2">
+                                    <label>Cidade/Local:</label>
+                                    <input type="text" name="local_cidade" placeholder="Ex: Recife/PE" />
+                                </div>
+                                <div class="form-group">
+                                    <label>Data do Fato:</label>
+                                    <input type="text" name="data_fato" placeholder="dd/mm/aaaa" />
+                                </div>
+                                <div class="form-group">
+                                    <label>Horário do Fato:</label>
+                                    <input type="text" name="hora_fato" placeholder="hh:mm" />
+                                </div>
+                                <div class="form-group full-width">
+                                    <label>Enquadramento Legal (Artigo do CPM):</label>
+                                    <input type="text" name="artigo_infracao" placeholder="Ex: Art. 290 do Código Penal Militar (Decreto-Lei nº 1.001/69)" />
+                                </div>
+
+                                <h2 class="section-header">Autoridades do Flagrante</h2>
+                                <div class="form-group span-3">
+                                    <label>Presidente do Flagrante (Nome Completo):</label>
+                                    <input type="text" name="presidente_nome" oninput="sincronizarCondutorPresidente()" />
+                                </div>
+                                <div class="form-group">
+                                    <label>Posto/Quadro:</label>
+                                    <input type="text" name="presidente_posto" placeholder="Ex: Maj QCO" oninput="sincronizarCondutorPresidente()" />
+                                </div>
+
+                                <div class="form-group span-2">
+                                    <label>Escrivão (Nome Completo):</label>
+                                    <input type="text" name="escrivao_nome" />
+                                </div>
+                                <div class="form-group">
+                                    <label>Posto/Graduação:</label>
+                                    <input type="text" name="escrivao_posto" placeholder="Ex: 2º Sgt" />
+                                </div>
+                                <div class="form-group">
+                                    <label>NIP / ID Militar:</label>
+                                    <input type="text" name="escrivao_nip" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ABA 2: INDICIADOS -->
+                        <div class="tab">
+                            <h2 class="section-header">2. Descrição do Delito e Qualificação dos Indiciados</h2>
+                            <div class="form-grid" style="margin-bottom: 20px;">
+                                <div class="full-width form-group">
+                                    <label>Descrição Sucinta do Delito (Para Portaria e Nota de Culpa):</label>
+                                    <textarea name="descricao_delito" rows="3" placeholder="Descrever a conduta, local e hora..."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="extra-item-box indiciado-box" style="margin-top:0;">
+                                <div class="item-counter-badge">1º Indiciado</div>
+                                <div class="form-grid">
+                                    <div class="span-2 form-group"><label>Nome Completo:</label><input type="text" name="indiciado_nome[]"></div>
+                                    <div class="form-group"><label>Posto/Grad:</label><input type="text" name="indiciado_posto[]"></div>
+                                    <div class="form-group"><label>Corpo/Quadro/Esp:</label><input type="text" name="indiciado_quadro[]"></div>
+
+                                    <div class="form-group"><label>ID Militar:</label><input type="text" name="indiciado_id_mil[]"></div>
+                                    <div class="form-group"><label>Órgão Exp (Mil):</label><input type="text" name="indiciado_orgao_mil[]"></div>
+                                    <div class="form-group"><label>CPF:</label><input type="text" name="indiciado_cpf[]"></div>
+                                    <div class="form-group"><label>NIP/Matrícula:</label><input type="text" name="indiciado_nip[]"></div>
+
+                                    <div class="form-group"><label>ID Civil (RG):</label><input type="text" name="indiciado_rg[]"></div>
+                                    <div class="form-group"><label>Órgão Exp (Civ):</label><input type="text" name="indiciado_orgao_civil[]"></div>
+                                    <div class="form-group"><label>Título Eleitor:</label><input type="text" name="indiciado_titulo[]"></div>
+                                    <div class="form-group"><label>Data Nasc:</label><input type="text" name="indiciado_nascimento[]" placeholder="dd/mm/aaaa"></div>
+
+                                    <div class="span-2 form-group"><label>Filiação (Mãe e Pai):</label><input type="text" name="indiciado_filiacao[]"></div>
+                                    <div class="form-group">
+                                        <label>Estado Civil:</label>
+                                        <select name="indiciado_estado_civil[]">
+                                            <option>Solteiro</option><option>Casado</option><option>Divorciado</option><option>Viúvo</option><option>União Estável</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label>Grau Instrução:</label>
+                                        <select name="indiciado_instrucao[]">
+                                            <option>Ensino Médio</option><option>Ensino Superior</option><option>Fundamental</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="form-group"><label>Naturalidade:</label><input type="text" name="indiciado_naturalidade[]"></div>
+                                    <div class="form-group"><label>Nacionalidade:</label><input type="text" name="indiciado_nacionalidade[]" value="Brasileira"></div>
+                                    <div class="span-2 form-group"><label>Endereço Completo:</label><input type="text" name="indiciado_endereco[]"></div>
+
+                                    <div class="span-2 form-group"><label>OM onde serve:</label><input type="text" name="indiciado_om_serve[]"></div>
+                                    <div class="form-group"><label>Telefone:</label><input type="text" name="indiciado_telefone[]"></div>
+                                    <div class="form-group"><label>E-mail:</label><input type="text" name="indiciado_email[]"></div>
+
+                                    <div class="span-2 form-group"><label>Profissão (se civil):</label><input type="text" name="indiciado_profissao[]"></div>
+                                    <div class="full-width form-group">
+                                        <label style="color:#005a9c;">Interrogatório (Depoimento):</label>
+                                        <textarea name="indiciado_depoimento[]" rows="5" placeholder="Descreva o que o indiciado declarou (a formatação inicial e pontuação serão ajustadas automaticamente)..."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="container-indiciados"></div>
+                        </div>
+
+                        <!-- ABA 3: CONDUTOR -->
+                        <div class="tab">
+                            <h2 class="section-header">3. Condutor</h2>
+                            <div class="form-group" style="margin-bottom:15px; background:#eef; padding:10px; border-radius:5px;">
+                                <label style="display:flex; align-items:center; gap:8px; margin:0; cursor:pointer;">
+                                    <input type="checkbox" id="chkCondutorPresidente" name="condutor_eh_presidente" value="sim" onchange="sincronizarCondutorPresidente()" />
+                                    O condutor é o presidente do flagrante (preencher automaticamente nome e posto).
+                                </label>
+                            </div>
+                            <div class="form-grid">
+                                <div class="span-3 form-group"><label>Nome Completo:</label><input type="text" name="condutor_nome"></div>
+                                <div class="form-group"><label>Posto/Grad:</label><input type="text" name="condutor_posto"></div>
+                                <div class="form-group"><label>ID Militar:</label><input type="text" name="condutor_id_mil"></div>
+                                <div class="form-group"><label>Órgão Exp:</label><input type="text" name="condutor_orgao_mil"></div>
+                                <div class="form-group"><label>CPF:</label><input type="text" name="condutor_cpf"></div>
+                                <div class="form-group"><label>NIP/Matrícula:</label><input type="text" name="condutor_nip"></div>
+                                <div class="form-group"><label>ID Civil (RG):</label><input type="text" name="condutor_rg"></div>
+                                <div class="form-group"><label>Órgão Exp (Civ):</label><input type="text" name="condutor_orgao_civil"></div>
+                                <div class="form-group"><label>Data Nasc:</label><input type="text" name="condutor_nascimento"></div>
+                                <div class="form-group"><label>Naturalidade:</label><input type="text" name="condutor_naturalidade"></div>
+                                <div class="span-2 form-group"><label>Filiação:</label><input type="text" name="condutor_filiacao"></div>
+                                <div class="span-2 form-group"><label>Endereço:</label><input type="text" name="condutor_endereco"></div>
+                                <div class="full-width form-group">
+                                    <label style="color:#005a9c;">Depoimento do Condutor:</label>
+                                    <textarea name="condutor_depoimento" rows="6" placeholder="Relate o depoimento do condutor..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ABA 4: TESTEMUNHAS -->
+                        <div class="tab">
+                            <h2 class="section-header">4. Testemunhas</h2>
+                            <div class="extra-item-box testemunha-box" style="margin-top:0;">
+                                <div class="item-counter-badge">1ª Testemunha</div>
+                                <div class="form-grid">
+                                    <div class="span-3 form-group"><label>Nome:</label><input type="text" name="testemunha_nome[]"></div>
+                                    <div class="form-group"><label>Posto/Grad:</label><input type="text" name="testemunha_posto[]"></div>
+                                    <div class="form-group"><label>ID Mil:</label><input type="text" name="testemunha_id_mil[]"></div>
+                                    <div class="form-group"><label>CPF:</label><input type="text" name="testemunha_cpf[]"></div>
+                                    <div class="form-group"><label>RG:</label><input type="text" name="testemunha_rg[]"></div>
+                                    <div class="form-group"><label>NIP:</label><input type="text" name="testemunha_nip[]"></div>
+                                    <div class="form-group"><label>Data Nasc:</label><input type="text" name="testemunha_nascimento[]"></div>
+                                    <div class="form-group"><label>Naturalidade:</label><input type="text" name="testemunha_naturalidade[]"></div>
+                                    <div class="span-2 form-group"><label>Filiação:</label><input type="text" name="testemunha_filiacao[]"></div>
+                                    <div class="full-width form-group"><label>Endereço:</label><input type="text" name="testemunha_endereco[]"></div>
+                                    <div class="full-width form-group"><label style="color:#005a9c;">Depoimento:</label><textarea name="testemunha_depoimento[]" rows="5" placeholder="Relate o depoimento..."></textarea></div>
+                                </div>
+                            </div>
+                            <div id="container-testemunhas"></div>
+                        </div>
+
+                        <!-- ABA 5: VÍTIMAS -->
+                        <div class="tab">
+                            <h2 class="section-header">5. Vítimas / Ofendidos (Opcional)</h2>
+                            <div class="extra-item-box vitima-box" style="margin-top:0;">
+                                <div class="item-counter-badge">1ª Vítima</div>
+                                <div class="form-grid">
+                                    <div class="span-3 form-group"><label>Nome:</label><input type="text" name="vitima_nome[]"></div>
+                                    <div class="form-group"><label>Posto/Grad:</label><input type="text" name="vitima_posto[]"></div>
+                                    <div class="form-group"><label>ID Mil:</label><input type="text" name="vitima_id_mil[]"></div>
+                                    <div class="form-group"><label>CPF:</label><input type="text" name="vitima_cpf[]"></div>
+                                    <div class="form-group"><label>RG:</label><input type="text" name="vitima_rg[]"></div>
+                                    <div class="form-group"><label>NIP:</label><input type="text" name="vitima_nip[]"></div>
+                                    <div class="form-group"><label>Data Nasc:</label><input type="text" name="vitima_nascimento[]"></div>
+                                    <div class="form-group"><label>Naturalidade:</label><input type="text" name="vitima_naturalidade[]"></div>
+                                    <div class="span-2 form-group"><label>Filiação:</label><input type="text" name="vitima_filiacao[]"></div>
+                                    <div class="full-width form-group"><label>Endereço:</label><input type="text" name="vitima_endereco[]"></div>
+                                    <div class="full-width form-group"><label style="color:#005a9c;">Depoimento:</label><textarea name="vitima_depoimento[]" rows="5" placeholder="Relate o depoimento (deixe o nome em branco se não houver vítima)..."></textarea></div>
+                                </div>
+                            </div>
+                            <div id="container-vitimas"></div>
+                        </div>
+
+                        <!-- ABA 6: FINALIZAÇÃO (SOMENTE LAVRATURA DO APF) -->
+                        <div class="tab">
+                            <h2 class="section-header">6. Finalização do APFD</h2>
+                            <div class="form-group">
+                                <label>Despachos Diversos (Ex: IML, Ofícios, Perícias):</label>
+                                <textarea name="despachos_apf[]" rows="3" placeholder="Ex: Oficie-se ao IML solicitando exame de corpo de delito..."></textarea>
+                                <button type="button" class="btn-small-action" onclick="maisDespacho('divDespachoFinal')">+ Adicionar Despacho</button>
+                                <div id="divDespachoFinal"></div>
+                            </div>
+
+                            <h3 style="margin-top:20px; font-weight:bold; color:#555;">Dados Complementares</h3>
+                            <div class="form-grid">
+                                <div class="span-2 form-group">
+                                    <label>Local Responsável pelo Exame de Corpo de Delito:</label>
+                                    <input type="text" name="local_exame_corpo_delito" placeholder="Ex: Hospital Militar de Área do Recife / IML">
+                                </div>
+                                <div class="span-2 form-group">
+                                    <label>Local da Prisão:</label>
+                                    <input type="text" name="local_prisao" placeholder="Ex: Xadrez da OM / BPE">
+                                </div>
+                                <div class="span-3 form-group"><label>Advogado Presente:</label><input type="text" name="advogado_nome"></div>
+                                <div class="form-group"><label>OAB:</label><input type="text" name="advogado_oab"></div>
+                                <div class="full-width form-group"><label>Complemento do Relatório:</label><textarea name="relatorio_final" rows="4" placeholder="Observações finais adicionais para o Relatório..."></textarea></div>
+                            </div>
+
+                            <hr style="margin:20px 0; border:0; border-top:1px solid #ddd;">
+                            <div class="form-grid">
+                                <div class="span-2 form-group"><label>Destinatário (Juiz):</label><input type="text" name="autoridade_judiciaria" value="MM JUIZ FEDERAL DA JUSTIÇA MILITAR"></div>
+                                <div class="span-2 form-group"><label>Autoridade Militar (Cmt):</label><input type="text" name="autoridade_militar"></div>
+                                <div class="form-group"><label>Data Final:</label><input type="text" name="data_final" placeholder="dd/mm/aaaa"></div>
+                            </div>
+                        </div>
+
+                        <!-- BOTÕES DO WIZARD -->
+                        <div class="buttons-container">
+                            <button type="button" id="prevBtn" onclick="nextPrev(-1)">Anterior</button>
+                            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                                <button type="button" id="btnAddIndiciado" class="btn-add" style="display:none;" onclick="addIndiciado()">+ Indiciado</button>
+                                <button type="button" id="btnAddTestemunha" class="btn-add" style="display:none;" onclick="addTestemunha()">+ Testemunha</button>
+                                <button type="button" id="btnAddVitima" class="btn-add" style="display:none;" onclick="addVitima()">+ Vítima</button>
+                                <button type="button" id="nextBtn" onclick="nextPrev(1)">Próximo</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- ÁREA DE VISUALIZAÇÃO E EXPORTAÇÃO -->
+                <div id="preview-modal-section">
+                    <div class="preview-toolbar">
+                        <div>
+                            <strong>Documentos do APFD Gerados</strong><br>
+                            <small style="opacity:0.85;">Revise abaixo e escolha baixar em Word editável ou imprimir/salvar em PDF.</small>
+                        </div>
+                        <div class="preview-toolbar-actions">
+                            <button type="button" class="btn-export btn-export-back" onclick="voltarAoFormulario()">← Editar Dados</button>
+                            <button type="button" class="btn-export btn-export-docx" onclick="baixarDOCX()">Baixar DOCX Editável</button>
+                            <button type="button" class="btn-export btn-export-pdf" onclick="imprimirPDF()">Imprimir / Salvar PDF</button>
+                        </div>
+                    </div>
+                    <div id="documento-apfd-output"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO 6: ADVOGADO -->
+        <section id="sec-advogado" class="app-section">
+            <div class="page-wrapper-inner">
+                <a href="#home" class="btn-voltar" onclick="navigateTo('home'); return false;">← Voltar ao Menu APFD</a>
+                <div class="apfd-page-container">
+                    <div class="apfd-header"><h1>Tratamento com o Advogado</h1></div>
+                    <div class="apfd-content">
+                        <h3>a. Legislação Pertinente (Lei nº 8.906/1994 – Estatuto da OAB)</h3>
+                        <blockquote>
+                            <strong>Art. 7º - São direitos do advogado:</strong><br><br>
+                            III - comunicar-se com seus clientes, pessoal e reservadamente, mesmo sem procuração, quando estes se acharem presos, detidos ou recolhidos em estabelecimentos civis ou militares;<br><br>
+                            XIV - examinar em qualquer repartição policial, mesmo sem procuração, autos de flagrante e de inquérito, findos ou em andamento, podendo copiar peças e tomar apontamentos;<br><br>
+                            XXI - assistir a seus clientes investigados durante a apuração de infrações, sob pena de nulidade absoluta do respectivo interrogatório ou depoimento...
+                        </blockquote>
+                        <div class="info-box">
+                            <strong>Súmula Vinculante do STF nº 14</strong><br>
+                            É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.
+                        </div>
+                        <div class="alert-box">
+                            <strong>1. Entrevista Reservada (Obrigatória)</strong><br>
+                            Caso haja acompanhamento por advogado ou defensor público, o presidente <strong>deverá garantir a entrevista reservada</strong> com o indiciado <strong>antes</strong> que preste suas declarações.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="app-footer">
+        <span>Sistema APFD 2.0 © 2026 por <strong>Gilberto Silva Xavier Júnior</strong> está licenciado sob <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br" target="_blank" rel="license noopener noreferrer" style="color:#005a9c; font-weight:600; text-decoration:none;">CC BY-NC 4.0</a></span>
+        <span class="apf-counter-badge">APFs gerados: <strong id="apf-counter-value">0</strong></span>
+    </footer>
+    <script src="js/app.js"></script>
+    <script src="js/gerador_apfd.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+SISTEMA APFD 2.0 - PASTA PORTÁTIL (100% OFFLINE)
+==================================================
+
+COMO USAR:
+1. Extraia esta pasta para qualquer computador, pendrive ou servidor de intranet.
+2. Dê dois cliques no arquivo "index.html" para abrir no Chrome, Edge ou Firefox.
+3. Não precisa de internet, PHP ou banco de dados.
+
+FUNCIONALIDADES:
+- Salvamento automático local enquanto você preenche.
+- Suporte a múltiplos indiciados, testemunhas, vítimas e despachos.
+- Geração automática de todas as peças do modelo oficial com Brasão da República.
+- Exportação em DOCX/DOC editável (Word e LibreOffice) e impressão/salvamento em PDF.
